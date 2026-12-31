@@ -1,0 +1,721 @@
+OrderID,Date,Region,Product,Category,UnitPrice,UnitCost,Quantity,Discount
+R00000,2025-07-12,East,Notebook set,Stationery,399,155,4,0.1
+R00001,2025-03-01,North,Storage box,Home,499,260,2,0.1
+R00002,2025-04-09,North,Pen set,Stationery,249,95,1,0.15
+R00003,2025-03-07,South,Storage box,Home,499,260,4,0.05
+R00004,2025-08-13,West,Notebook set,Stationery,399,155,5,0.15
+R00005,2025-06-11,South,Notebook set,Stationery,399,155,3,0.15
+R00006,2025-02-01,South,Keyboard,Electronics,1599,930,4,0.05
+R00007,2025-03-29,West,Storage box,Home,499,260,4,0.05
+R00008,2025-04-17,North,Bottle,Lifestyle,699,310,4,0.05
+R00009,2025-04-26,East,Monitor,Electronics,13999,9700,5,0.15
+R00010,2025-06-20,South,Storage box,Home,499,260,5,0.15
+R00011,2025-08-28,South,Notebook set,Stationery,399,155,4,0.0
+R00012,2025-05-24,North,Storage box,Home,499,260,5,0.0
+R00013,2025-05-30,East,Storage box,Home,499,260,4,0.15
+R00014,2025-04-09,South,Notebook set,Stationery,399,155,4,0.0
+R00015,2025-05-05,South,Backpack,Lifestyle,1999,1100,5,0.1
+R00016,2025-10-06,South,Storage box,Home,499,260,5,0.15
+R00017,2025-03-11,West,Monitor,Electronics,13999,9700,4,0.05
+R00018,2025-03-30,East,Pen set,Stationery,249,95,5,0.15
+R00019,2025-04-06,North,Bottle,Lifestyle,699,310,3,0.05
+R00020,2025-01-10,East,Desk lamp,Home,1299,725,5,0.05
+R00021,2025-09-09,West,Backpack,Lifestyle,1999,1100,5,0.1
+R00022,2025-09-28,West,Storage box,Home,499,260,1,0.0
+R00023,2025-08-02,South,Pen set,Stationery,249,95,4,0.1
+R00024,2025-10-20,East,Notebook set,Stationery,399,155,5,0.0
+R00025,2025-10-12,South,Keyboard,Electronics,1599,930,2,0.05
+R00026,2025-10-27,South,Backpack,Lifestyle,1999,1100,5,0.05
+R00027,2025-04-12,East,Backpack,Lifestyle,1999,1100,3,0.05
+R00028,2025-01-20,East,Keyboard,Electronics,1599,930,5,0.05
+R00029,2025-12-04,South,Storage box,Home,499,260,1,0.05
+R00030,2025-09-01,West,Notebook set,Stationery,399,155,5,0.0
+R00031,2025-05-31,North,Monitor,Electronics,13999,9700,1,0.0
+R00032,2025-09-23,South,Storage box,Home,499,260,2,0.1
+R00033,2025-11-01,East,Notebook set,Stationery,399,155,1,0.0
+R00034,2025-09-12,South,Pen set,Stationery,249,95,1,0.05
+R00035,2025-11-07,East,Keyboard,Electronics,1599,930,3,0.0
+R00036,2025-05-14,North,Pen set,Stationery,249,95,1,0.0
+R00037,2025-09-23,North,Keyboard,Electronics,1599,930,2,0.05
+R00038,2025-07-20,East,Keyboard,Electronics,1599,930,1,0.05
+R00039,2025-12-24,South,Bottle,Lifestyle,699,310,4,0.1
+R00040,2025-02-22,North,Notebook set,Stationery,399,155,1,0.1
+R00041,2025-06-03,West,Desk lamp,Home,1299,725,3,0.1
+R00042,2025-07-24,South,Pen set,Stationery,249,95,4,0.05
+R00043,2025-12-29,South,Keyboard,Electronics,1599,930,5,0.0
+R00044,2025-03-16,West,Pen set,Stationery,249,95,4,0.1
+R00045,2025-05-12,North,Pen set,Stationery,249,95,3,0.05
+R00046,2025-07-04,West,Storage box,Home,499,260,4,0.0
+R00047,2025-08-10,North,Keyboard,Electronics,1599,930,1,0.0
+R00048,2025-01-05,South,Backpack,Lifestyle,1999,1100,2,0.0
+R00049,2025-06-06,North,Notebook set,Stationery,399,155,4,0.05
+R00050,2025-11-02,West,Notebook set,Stationery,399,155,5,0.0
+R00051,2025-01-23,East,Notebook set,Stationery,399,155,1,0.0
+R00052,2025-12-13,East,Keyboard,Electronics,1599,930,5,0.05
+R00053,2025-09-27,East,Desk lamp,Home,1299,725,5,0.05
+R00054,2025-06-15,North,Monitor,Electronics,13999,9700,3,0.0
+R00055,2025-02-07,West,Monitor,Electronics,13999,9700,3,0.1
+R00056,2025-12-10,North,Notebook set,Stationery,399,155,1,0.1
+R00057,2025-08-28,South,Desk lamp,Home,1299,725,4,0.0
+R00058,2025-01-28,East,Bottle,Lifestyle,699,310,2,0.05
+R00059,2025-04-24,North,Storage box,Home,499,260,5,0.1
+R00060,2025-01-29,North,Keyboard,Electronics,1599,930,4,0.05
+R00061,2025-03-08,South,Backpack,Lifestyle,1999,1100,5,0.0
+R00062,2025-01-21,East,Keyboard,Electronics,1599,930,3,0.1
+R00063,2025-04-12,North,Storage box,Home,499,260,1,0.15
+R00064,2025-06-15,North,Notebook set,Stationery,399,155,2,0.05
+R00065,2025-02-05,West,Monitor,Electronics,13999,9700,4,0.0
+R00066,2025-07-16,South,Pen set,Stationery,249,95,4,0.15
+R00067,2025-06-30,West,Storage box,Home,499,260,4,0.05
+R00068,2025-01-08,East,Desk lamp,Home,1299,725,4,0.1
+R00069,2025-04-08,West,Notebook set,Stationery,399,155,4,0.05
+R00070,2025-09-05,East,Storage box,Home,499,260,4,0.0
+R00071,2025-08-17,West,Pen set,Stationery,249,95,3,0.05
+R00072,2025-12-05,South,Notebook set,Stationery,399,155,5,0.05
+R00073,2025-10-20,South,Notebook set,Stationery,399,155,4,0.05
+R00074,2025-04-21,West,Bottle,Lifestyle,699,310,3,0.05
+R00075,2025-11-01,South,Bottle,Lifestyle,699,310,5,0.1
+R00076,2025-07-10,South,Bottle,Lifestyle,699,310,4,0.05
+R00077,2025-10-28,East,Notebook set,Stationery,399,155,4,0.05
+R00078,2025-12-12,South,Monitor,Electronics,13999,9700,2,0.1
+R00079,2025-01-03,North,Pen set,Stationery,249,95,3,0.1
+R00080,2025-11-20,West,Storage box,Home,499,260,2,0.1
+R00081,2025-08-03,South,Storage box,Home,499,260,3,0.0
+R00082,2025-10-03,South,Pen set,Stationery,249,95,1,0.05
+R00083,2025-04-02,South,Storage box,Home,499,260,5,0.05
+R00084,2025-06-02,North,Notebook set,Stationery,399,155,5,0.1
+R00085,2025-02-11,South,Notebook set,Stationery,399,155,4,0.15
+R00086,2025-08-17,East,Notebook set,Stationery,399,155,2,0.15
+R00087,2025-04-13,North,Bottle,Lifestyle,699,310,1,0.0
+R00088,2025-10-03,South,Backpack,Lifestyle,1999,1100,5,0.0
+R00089,2025-05-17,South,Pen set,Stationery,249,95,4,0.1
+R00090,2025-04-18,North,Notebook set,Stationery,399,155,3,0.0
+R00091,2025-09-12,South,Backpack,Lifestyle,1999,1100,2,0.1
+R00092,2025-05-25,South,Notebook set,Stationery,399,155,5,0.0
+R00093,2025-02-27,South,Bottle,Lifestyle,699,310,4,0.0
+R00094,2025-10-20,North,Storage box,Home,499,260,2,0.05
+R00095,2025-01-18,South,Notebook set,Stationery,399,155,2,0.0
+R00096,2025-05-03,North,Bottle,Lifestyle,699,310,4,0.1
+R00097,2025-07-19,North,Notebook set,Stationery,399,155,1,0.1
+R00098,2025-12-12,South,Notebook set,Stationery,399,155,5,0.05
+R00099,2025-07-30,South,Bottle,Lifestyle,699,310,4,0.05
+R00100,2025-07-19,North,Keyboard,Electronics,1599,930,2,0.1
+R00101,2025-12-19,West,Desk lamp,Home,1299,725,1,0.05
+R00102,2025-05-04,South,Bottle,Lifestyle,699,310,5,0.0
+R00103,2025-08-25,South,Pen set,Stationery,249,95,4,0.1
+R00104,2025-02-11,West,Pen set,Stationery,249,95,3,0.0
+R00105,2025-04-05,South,Keyboard,Electronics,1599,930,5,0.0
+R00106,2025-08-13,South,Pen set,Stationery,249,95,2,0.0
+R00107,2025-11-12,South,Keyboard,Electronics,1599,930,1,0.1
+R00108,2025-07-23,South,Desk lamp,Home,1299,725,3,0.0
+R00109,2025-08-30,South,Pen set,Stationery,249,95,1,0.1
+R00110,2025-07-08,West,Desk lamp,Home,1299,725,3,0.05
+R00111,2025-07-07,North,Pen set,Stationery,249,95,4,0.0
+R00112,2025-05-25,West,Notebook set,Stationery,399,155,1,0.1
+R00113,2025-04-27,West,Backpack,Lifestyle,1999,1100,1,0.1
+R00114,2025-07-21,North,Storage box,Home,499,260,3,0.0
+R00115,2025-07-26,South,Keyboard,Electronics,1599,930,5,0.05
+R00116,2025-01-31,South,Storage box,Home,499,260,4,0.0
+R00117,2025-03-02,East,Storage box,Home,499,260,2,0.15
+R00118,2025-10-06,North,Pen set,Stationery,249,95,4,0.1
+R00119,2025-04-07,South,Notebook set,Stationery,399,155,2,0.05
+R00120,2025-01-04,West,Bottle,Lifestyle,699,310,5,0.05
+R00121,2025-03-13,North,Bottle,Lifestyle,699,310,4,0.0
+R00122,2025-03-30,South,Notebook set,Stationery,399,155,5,0.1
+R00123,2025-02-08,South,Desk lamp,Home,1299,725,1,0.0
+R00124,2025-07-10,North,Notebook set,Stationery,399,155,5,0.05
+R00125,2025-09-10,South,Pen set,Stationery,249,95,4,0.0
+R00126,2025-09-22,East,Desk lamp,Home,1299,725,5,0.0
+R00127,2025-03-05,West,Desk lamp,Home,1299,725,2,0.1
+R00128,2025-11-23,South,Keyboard,Electronics,1599,930,3,0.0
+R00129,2025-12-18,East,Storage box,Home,499,260,2,0.05
+R00130,2025-08-03,East,Keyboard,Electronics,1599,930,3,0.0
+R00131,2025-01-21,South,Pen set,Stationery,249,95,5,0.05
+R00132,2025-12-04,North,Keyboard,Electronics,1599,930,1,0.1
+R00133,2025-03-08,North,Desk lamp,Home,1299,725,5,0.0
+R00134,2025-07-24,West,Notebook set,Stationery,399,155,1,0.0
+R00135,2025-07-06,South,Pen set,Stationery,249,95,1,0.1
+R00136,2025-06-04,North,Notebook set,Stationery,399,155,5,0.15
+R00137,2025-02-14,North,Notebook set,Stationery,399,155,3,0.0
+R00138,2025-07-20,North,Storage box,Home,499,260,2,0.0
+R00139,2025-03-21,West,Pen set,Stationery,249,95,1,0.0
+R00140,2025-11-18,East,Backpack,Lifestyle,1999,1100,1,0.1
+R00141,2025-07-16,East,Notebook set,Stationery,399,155,1,0.0
+R00142,2025-09-13,North,Backpack,Lifestyle,1999,1100,1,0.05
+R00143,2025-09-08,North,Storage box,Home,499,260,5,0.1
+R00144,2025-12-25,North,Storage box,Home,499,260,5,0.05
+R00145,2025-12-08,North,Notebook set,Stationery,399,155,3,0.05
+R00146,2025-04-10,South,Notebook set,Stationery,399,155,4,0.0
+R00147,2025-08-16,West,Pen set,Stationery,249,95,4,0.05
+R00148,2025-01-27,South,Keyboard,Electronics,1599,930,2,0.05
+R00149,2025-01-03,West,Keyboard,Electronics,1599,930,1,0.05
+R00150,2025-11-02,South,Bottle,Lifestyle,699,310,5,0.05
+R00151,2025-07-26,South,Notebook set,Stationery,399,155,2,0.1
+R00152,2025-11-22,North,Monitor,Electronics,13999,9700,3,0.0
+R00153,2025-03-16,South,Keyboard,Electronics,1599,930,4,0.15
+R00154,2025-07-23,North,Bottle,Lifestyle,699,310,4,0.1
+R00155,2025-12-19,West,Backpack,Lifestyle,1999,1100,5,0.0
+R00156,2025-12-02,East,Backpack,Lifestyle,1999,1100,5,0.0
+R00157,2025-12-10,South,Pen set,Stationery,249,95,3,0.05
+R00158,2025-02-20,North,Bottle,Lifestyle,699,310,5,0.05
+R00159,2025-08-17,North,Notebook set,Stationery,399,155,3,0.05
+R00160,2025-04-02,East,Storage box,Home,499,260,1,0.0
+R00161,2025-12-09,East,Storage box,Home,499,260,4,0.05
+R00162,2025-06-30,West,Monitor,Electronics,13999,9700,2,0.05
+R00163,2025-07-10,West,Storage box,Home,499,260,3,0.1
+R00164,2025-07-08,West,Keyboard,Electronics,1599,930,2,0.0
+R00165,2025-02-06,West,Backpack,Lifestyle,1999,1100,1,0.05
+R00166,2025-06-27,North,Pen set,Stationery,249,95,5,0.05
+R00167,2025-07-23,South,Desk lamp,Home,1299,725,1,0.05
+R00168,2025-09-09,East,Pen set,Stationery,249,95,2,0.05
+R00169,2025-01-13,North,Pen set,Stationery,249,95,1,0.05
+R00170,2025-11-13,North,Desk lamp,Home,1299,725,5,0.1
+R00171,2025-10-31,West,Notebook set,Stationery,399,155,1,0.05
+R00172,2025-04-16,South,Storage box,Home,499,260,1,0.1
+R00173,2025-12-05,South,Keyboard,Electronics,1599,930,1,0.0
+R00174,2025-10-05,North,Storage box,Home,499,260,2,0.0
+R00175,2025-04-18,North,Desk lamp,Home,1299,725,4,0.05
+R00176,2025-04-10,South,Pen set,Stationery,249,95,2,0.0
+R00177,2025-07-21,North,Notebook set,Stationery,399,155,4,0.0
+R00178,2025-11-14,North,Backpack,Lifestyle,1999,1100,5,0.0
+R00179,2025-02-01,West,Bottle,Lifestyle,699,310,5,0.05
+R00180,2025-07-30,North,Desk lamp,Home,1299,725,4,0.05
+R00181,2025-06-03,North,Keyboard,Electronics,1599,930,2,0.05
+R00182,2025-04-16,East,Keyboard,Electronics,1599,930,2,0.1
+R00183,2025-06-06,South,Bottle,Lifestyle,699,310,3,0.1
+R00184,2025-08-26,East,Backpack,Lifestyle,1999,1100,5,0.05
+R00185,2025-05-26,East,Notebook set,Stationery,399,155,5,0.1
+R00186,2025-05-04,East,Notebook set,Stationery,399,155,5,0.05
+R00187,2025-11-28,South,Keyboard,Electronics,1599,930,2,0.1
+R00188,2025-06-16,West,Bottle,Lifestyle,699,310,1,0.05
+R00189,2025-12-12,South,Notebook set,Stationery,399,155,5,0.0
+R00190,2025-11-28,West,Desk lamp,Home,1299,725,5,0.0
+R00191,2025-07-24,East,Backpack,Lifestyle,1999,1100,5,0.0
+R00192,2025-01-24,West,Notebook set,Stationery,399,155,2,0.0
+R00193,2025-12-25,East,Notebook set,Stationery,399,155,4,0.05
+R00194,2025-03-26,West,Notebook set,Stationery,399,155,1,0.0
+R00195,2025-01-30,North,Desk lamp,Home,1299,725,3,0.05
+R00196,2025-04-23,South,Desk lamp,Home,1299,725,2,0.15
+R00197,2025-06-27,South,Storage box,Home,499,260,4,0.0
+R00198,2025-07-11,North,Notebook set,Stationery,399,155,1,0.15
+R00199,2025-05-26,South,Backpack,Lifestyle,1999,1100,2,0.1
+R00200,2025-06-16,West,Backpack,Lifestyle,1999,1100,4,0.1
+R00201,2025-05-11,East,Keyboard,Electronics,1599,930,1,0.0
+R00202,2025-07-31,West,Desk lamp,Home,1299,725,3,0.0
+R00203,2025-03-06,West,Pen set,Stationery,249,95,1,0.0
+R00204,2025-07-04,North,Storage box,Home,499,260,5,0.15
+R00205,2025-12-17,North,Desk lamp,Home,1299,725,4,0.05
+R00206,2025-08-01,North,Storage box,Home,499,260,4,0.05
+R00207,2025-09-15,West,Pen set,Stationery,249,95,5,0.05
+R00208,2025-08-08,West,Pen set,Stationery,249,95,4,0.05
+R00209,2025-01-10,South,Notebook set,Stationery,399,155,4,0.0
+R00210,2025-03-17,East,Keyboard,Electronics,1599,930,3,0.0
+R00211,2025-12-12,South,Storage box,Home,499,260,4,0.1
+R00212,2025-12-22,North,Bottle,Lifestyle,699,310,1,0.05
+R00213,2025-02-26,South,Storage box,Home,499,260,1,0.0
+R00214,2025-12-25,North,Keyboard,Electronics,1599,930,4,0.05
+R00215,2025-10-10,East,Desk lamp,Home,1299,725,1,0.15
+R00216,2025-01-22,North,Bottle,Lifestyle,699,310,2,0.1
+R00217,2025-10-02,South,Backpack,Lifestyle,1999,1100,4,0.0
+R00218,2025-04-15,South,Backpack,Lifestyle,1999,1100,3,0.0
+R00219,2025-09-11,North,Keyboard,Electronics,1599,930,2,0.0
+R00220,2025-12-24,West,Backpack,Lifestyle,1999,1100,4,0.1
+R00221,2025-10-16,West,Bottle,Lifestyle,699,310,4,0.15
+R00222,2025-08-19,South,Notebook set,Stationery,399,155,4,0.1
+R00223,2025-09-21,West,Monitor,Electronics,13999,9700,1,0.0
+R00224,2025-04-18,South,Storage box,Home,499,260,5,0.05
+R00225,2025-07-12,North,Keyboard,Electronics,1599,930,4,0.0
+R00226,2025-12-15,West,Pen set,Stationery,249,95,3,0.1
+R00227,2025-12-27,East,Notebook set,Stationery,399,155,3,0.1
+R00228,2025-03-07,South,Desk lamp,Home,1299,725,3,0.0
+R00229,2025-07-24,East,Notebook set,Stationery,399,155,4,0.1
+R00230,2025-01-31,North,Desk lamp,Home,1299,725,5,0.0
+R00231,2025-08-25,East,Keyboard,Electronics,1599,930,4,0.1
+R00232,2025-07-29,West,Notebook set,Stationery,399,155,4,0.05
+R00233,2025-04-06,South,Desk lamp,Home,1299,725,3,0.05
+R00234,2025-02-17,North,Monitor,Electronics,13999,9700,3,0.1
+R00235,2025-04-05,East,Storage box,Home,499,260,4,0.0
+R00236,2025-11-12,South,Storage box,Home,499,260,2,0.05
+R00237,2025-01-23,West,Bottle,Lifestyle,699,310,1,0.0
+R00238,2025-11-10,North,Desk lamp,Home,1299,725,2,0.05
+R00239,2025-01-02,West,Storage box,Home,499,260,3,0.05
+R00240,2025-10-31,West,Keyboard,Electronics,1599,930,3,0.0
+R00241,2025-12-24,South,Backpack,Lifestyle,1999,1100,5,0.1
+R00242,2025-02-04,North,Bottle,Lifestyle,699,310,5,0.0
+R00243,2025-08-29,North,Notebook set,Stationery,399,155,5,0.1
+R00244,2025-09-26,North,Notebook set,Stationery,399,155,5,0.0
+R00245,2025-05-13,West,Pen set,Stationery,249,95,2,0.05
+R00246,2025-04-20,West,Notebook set,Stationery,399,155,5,0.0
+R00247,2025-05-06,West,Desk lamp,Home,1299,725,5,0.05
+R00248,2025-06-03,South,Keyboard,Electronics,1599,930,1,0.0
+R00249,2025-10-02,North,Monitor,Electronics,13999,9700,3,0.0
+R00250,2025-10-07,West,Bottle,Lifestyle,699,310,1,0.0
+R00251,2025-04-30,West,Notebook set,Stationery,399,155,3,0.0
+R00252,2025-09-01,South,Pen set,Stationery,249,95,1,0.05
+R00253,2025-05-14,West,Pen set,Stationery,249,95,2,0.0
+R00254,2025-03-30,East,Keyboard,Electronics,1599,930,1,0.05
+R00255,2025-03-21,North,Pen set,Stationery,249,95,2,0.1
+R00256,2025-10-04,West,Pen set,Stationery,249,95,1,0.05
+R00257,2025-07-26,East,Keyboard,Electronics,1599,930,4,0.0
+R00258,2025-10-09,North,Notebook set,Stationery,399,155,5,0.15
+R00259,2025-02-13,East,Notebook set,Stationery,399,155,5,0.05
+R00260,2025-03-05,South,Backpack,Lifestyle,1999,1100,4,0.15
+R00261,2025-02-01,East,Storage box,Home,499,260,2,0.05
+R00262,2025-11-10,South,Bottle,Lifestyle,699,310,1,0.0
+R00263,2025-01-24,North,Notebook set,Stationery,399,155,5,0.05
+R00264,2025-03-12,South,Notebook set,Stationery,399,155,5,0.0
+R00265,2025-05-02,North,Storage box,Home,499,260,2,0.1
+R00266,2025-07-23,North,Pen set,Stationery,249,95,4,0.05
+R00267,2025-07-23,South,Backpack,Lifestyle,1999,1100,3,0.05
+R00268,2025-09-09,East,Notebook set,Stationery,399,155,2,0.0
+R00269,2025-01-16,North,Notebook set,Stationery,399,155,3,0.0
+R00270,2025-01-06,North,Backpack,Lifestyle,1999,1100,3,0.05
+R00271,2025-10-20,North,Notebook set,Stationery,399,155,3,0.15
+R00272,2025-06-30,East,Backpack,Lifestyle,1999,1100,4,0.05
+R00273,2025-10-27,North,Keyboard,Electronics,1599,930,3,0.0
+R00274,2025-11-23,East,Notebook set,Stationery,399,155,2,0.05
+R00275,2025-10-08,West,Bottle,Lifestyle,699,310,2,0.05
+R00276,2025-04-30,South,Desk lamp,Home,1299,725,4,0.0
+R00277,2025-05-08,South,Storage box,Home,499,260,5,0.1
+R00278,2025-12-28,West,Keyboard,Electronics,1599,930,1,0.0
+R00279,2025-06-11,South,Storage box,Home,499,260,4,0.05
+R00280,2025-01-25,South,Storage box,Home,499,260,4,0.0
+R00281,2025-12-07,North,Backpack,Lifestyle,1999,1100,4,0.05
+R00282,2025-04-09,East,Desk lamp,Home,1299,725,5,0.05
+R00283,2025-11-05,South,Bottle,Lifestyle,699,310,4,0.1
+R00284,2025-05-02,South,Storage box,Home,499,260,1,0.1
+R00285,2025-05-19,South,Notebook set,Stationery,399,155,5,0.05
+R00286,2025-04-06,South,Notebook set,Stationery,399,155,3,0.0
+R00287,2025-06-21,West,Storage box,Home,499,260,1,0.0
+R00288,2025-01-09,West,Storage box,Home,499,260,2,0.05
+R00289,2025-01-20,West,Desk lamp,Home,1299,725,4,0.0
+R00290,2025-01-13,West,Keyboard,Electronics,1599,930,3,0.05
+R00291,2025-10-23,West,Pen set,Stationery,249,95,3,0.05
+R00292,2025-10-18,South,Storage box,Home,499,260,2,0.05
+R00293,2025-09-17,South,Backpack,Lifestyle,1999,1100,1,0.05
+R00294,2025-01-18,West,Notebook set,Stationery,399,155,5,0.0
+R00295,2025-04-30,North,Monitor,Electronics,13999,9700,4,0.0
+R00296,2025-02-25,West,Storage box,Home,499,260,5,0.05
+R00297,2025-06-28,West,Keyboard,Electronics,1599,930,3,0.15
+R00298,2025-11-23,West,Notebook set,Stationery,399,155,4,0.05
+R00299,2025-02-11,East,Backpack,Lifestyle,1999,1100,4,0.05
+R00300,2025-12-17,East,Pen set,Stationery,249,95,3,0.0
+R00301,2025-07-02,East,Keyboard,Electronics,1599,930,2,0.1
+R00302,2025-01-30,South,Desk lamp,Home,1299,725,1,0.15
+R00303,2025-11-12,West,Keyboard,Electronics,1599,930,5,0.1
+R00304,2025-10-11,East,Backpack,Lifestyle,1999,1100,3,0.0
+R00305,2025-06-23,South,Backpack,Lifestyle,1999,1100,2,0.05
+R00306,2025-10-23,West,Bottle,Lifestyle,699,310,4,0.0
+R00307,2025-12-27,South,Backpack,Lifestyle,1999,1100,2,0.15
+R00308,2025-01-16,South,Monitor,Electronics,13999,9700,3,0.1
+R00309,2025-02-09,East,Notebook set,Stationery,399,155,5,0.05
+R00310,2025-10-01,West,Pen set,Stationery,249,95,2,0.1
+R00311,2025-06-01,East,Storage box,Home,499,260,3,0.15
+R00312,2025-08-17,South,Notebook set,Stationery,399,155,4,0.05
+R00313,2025-10-18,South,Pen set,Stationery,249,95,3,0.0
+R00314,2025-03-18,West,Bottle,Lifestyle,699,310,5,0.05
+R00315,2025-01-23,South,Bottle,Lifestyle,699,310,3,0.0
+R00316,2025-07-11,North,Notebook set,Stationery,399,155,1,0.1
+R00317,2025-11-06,East,Backpack,Lifestyle,1999,1100,5,0.05
+R00318,2025-04-26,North,Desk lamp,Home,1299,725,5,0.05
+R00319,2025-03-06,South,Notebook set,Stationery,399,155,2,0.1
+R00320,2025-07-07,West,Monitor,Electronics,13999,9700,2,0.1
+R00321,2025-03-02,North,Backpack,Lifestyle,1999,1100,3,0.05
+R00322,2025-09-02,East,Backpack,Lifestyle,1999,1100,3,0.05
+R00323,2025-05-06,West,Backpack,Lifestyle,1999,1100,4,0.0
+R00324,2025-07-19,South,Keyboard,Electronics,1599,930,4,0.0
+R00325,2025-11-01,South,Keyboard,Electronics,1599,930,5,0.05
+R00326,2025-02-14,East,Backpack,Lifestyle,1999,1100,5,0.0
+R00327,2025-11-28,West,Notebook set,Stationery,399,155,3,0.05
+R00328,2025-09-06,East,Bottle,Lifestyle,699,310,4,0.0
+R00329,2025-02-02,North,Storage box,Home,499,260,3,0.1
+R00330,2025-05-31,North,Keyboard,Electronics,1599,930,4,0.1
+R00331,2025-05-29,South,Backpack,Lifestyle,1999,1100,3,0.1
+R00332,2025-09-21,East,Storage box,Home,499,260,4,0.1
+R00333,2025-01-02,East,Storage box,Home,499,260,5,0.1
+R00334,2025-09-13,West,Desk lamp,Home,1299,725,5,0.15
+R00335,2025-05-09,East,Storage box,Home,499,260,3,0.05
+R00336,2025-03-03,North,Desk lamp,Home,1299,725,3,0.1
+R00337,2025-05-30,North,Monitor,Electronics,13999,9700,5,0.15
+R00338,2025-05-12,North,Pen set,Stationery,249,95,2,0.0
+R00339,2025-04-01,West,Backpack,Lifestyle,1999,1100,2,0.05
+R00340,2025-12-02,South,Keyboard,Electronics,1599,930,4,0.05
+R00341,2025-02-26,East,Bottle,Lifestyle,699,310,5,0.1
+R00342,2025-07-31,West,Bottle,Lifestyle,699,310,2,0.1
+R00343,2025-06-16,West,Backpack,Lifestyle,1999,1100,5,0.0
+R00344,2025-03-19,North,Storage box,Home,499,260,1,0.0
+R00345,2025-12-30,South,Notebook set,Stationery,399,155,2,0.0
+R00346,2025-01-24,West,Monitor,Electronics,13999,9700,5,0.1
+R00347,2025-12-29,South,Keyboard,Electronics,1599,930,1,0.1
+R00348,2025-01-10,South,Pen set,Stationery,249,95,5,0.15
+R00349,2025-01-22,West,Desk lamp,Home,1299,725,4,0.05
+R00350,2025-08-05,South,Pen set,Stationery,249,95,2,0.1
+R00351,2025-07-30,North,Keyboard,Electronics,1599,930,3,0.05
+R00352,2025-04-25,East,Desk lamp,Home,1299,725,1,0.05
+R00353,2025-01-09,East,Storage box,Home,499,260,4,0.0
+R00354,2025-11-03,North,Pen set,Stationery,249,95,3,0.0
+R00355,2025-05-30,North,Desk lamp,Home,1299,725,4,0.05
+R00356,2025-01-22,West,Storage box,Home,499,260,5,0.0
+R00357,2025-05-10,South,Keyboard,Electronics,1599,930,2,0.1
+R00358,2025-05-17,South,Pen set,Stationery,249,95,3,0.0
+R00359,2025-03-08,West,Bottle,Lifestyle,699,310,1,0.0
+R00360,2025-11-17,West,Notebook set,Stationery,399,155,2,0.1
+R00361,2025-09-23,East,Notebook set,Stationery,399,155,2,0.05
+R00362,2025-04-20,North,Monitor,Electronics,13999,9700,1,0.0
+R00363,2025-10-10,South,Storage box,Home,499,260,2,0.05
+R00364,2025-05-30,North,Bottle,Lifestyle,699,310,5,0.05
+R00365,2025-07-15,North,Notebook set,Stationery,399,155,1,0.0
+R00366,2025-05-11,East,Bottle,Lifestyle,699,310,4,0.05
+R00367,2025-04-28,East,Keyboard,Electronics,1599,930,4,0.1
+R00368,2025-08-08,South,Backpack,Lifestyle,1999,1100,3,0.1
+R00369,2025-11-16,North,Bottle,Lifestyle,699,310,3,0.1
+R00370,2025-01-27,South,Bottle,Lifestyle,699,310,2,0.0
+R00371,2025-01-14,South,Bottle,Lifestyle,699,310,4,0.0
+R00372,2025-04-03,East,Desk lamp,Home,1299,725,2,0.05
+R00373,2025-08-27,West,Storage box,Home,499,260,3,0.0
+R00374,2025-01-25,East,Pen set,Stationery,249,95,3,0.1
+R00375,2025-11-06,South,Desk lamp,Home,1299,725,1,0.1
+R00376,2025-08-12,East,Pen set,Stationery,249,95,1,0.0
+R00377,2025-11-08,South,Notebook set,Stationery,399,155,5,0.15
+R00378,2025-09-08,South,Storage box,Home,499,260,2,0.0
+R00379,2025-02-28,North,Backpack,Lifestyle,1999,1100,4,0.05
+R00380,2025-12-04,West,Storage box,Home,499,260,4,0.0
+R00381,2025-06-07,South,Keyboard,Electronics,1599,930,1,0.05
+R00382,2025-09-27,East,Desk lamp,Home,1299,725,5,0.0
+R00383,2025-10-13,West,Keyboard,Electronics,1599,930,5,0.0
+R00384,2025-01-25,South,Storage box,Home,499,260,2,0.1
+R00385,2025-06-03,North,Storage box,Home,499,260,2,0.0
+R00386,2025-08-07,South,Storage box,Home,499,260,5,0.15
+R00387,2025-01-03,South,Keyboard,Electronics,1599,930,1,0.15
+R00388,2025-01-19,South,Notebook set,Stationery,399,155,4,0.1
+R00389,2025-03-06,South,Notebook set,Stationery,399,155,5,0.0
+R00390,2025-07-26,South,Notebook set,Stationery,399,155,2,0.05
+R00391,2025-09-24,East,Storage box,Home,499,260,1,0.15
+R00392,2025-11-03,South,Desk lamp,Home,1299,725,1,0.0
+R00393,2025-08-31,North,Storage box,Home,499,260,4,0.0
+R00394,2025-02-03,West,Backpack,Lifestyle,1999,1100,2,0.0
+R00395,2025-05-28,West,Storage box,Home,499,260,2,0.05
+R00396,2025-07-30,West,Bottle,Lifestyle,699,310,3,0.05
+R00397,2025-10-04,South,Bottle,Lifestyle,699,310,2,0.0
+R00398,2025-04-08,South,Backpack,Lifestyle,1999,1100,3,0.05
+R00399,2025-07-28,West,Backpack,Lifestyle,1999,1100,4,0.05
+R00400,2025-03-22,North,Desk lamp,Home,1299,725,3,0.1
+R00401,2025-08-23,West,Desk lamp,Home,1299,725,1,0.0
+R00402,2025-03-26,East,Backpack,Lifestyle,1999,1100,1,0.15
+R00403,2025-08-20,North,Keyboard,Electronics,1599,930,3,0.1
+R00404,2025-12-12,West,Pen set,Stationery,249,95,4,0.1
+R00405,2025-10-13,South,Backpack,Lifestyle,1999,1100,1,0.1
+R00406,2025-05-29,West,Monitor,Electronics,13999,9700,5,0.1
+R00407,2025-08-07,South,Desk lamp,Home,1299,725,1,0.1
+R00408,2025-09-28,North,Bottle,Lifestyle,699,310,1,0.1
+R00409,2025-10-24,South,Storage box,Home,499,260,3,0.0
+R00410,2025-11-29,South,Keyboard,Electronics,1599,930,4,0.1
+R00411,2025-12-15,West,Bottle,Lifestyle,699,310,5,0.05
+R00412,2025-02-12,South,Storage box,Home,499,260,2,0.1
+R00413,2025-10-27,South,Bottle,Lifestyle,699,310,1,0.05
+R00414,2025-06-24,West,Backpack,Lifestyle,1999,1100,4,0.0
+R00415,2025-04-30,North,Backpack,Lifestyle,1999,1100,4,0.1
+R00416,2025-10-12,South,Notebook set,Stationery,399,155,4,0.05
+R00417,2025-02-07,North,Notebook set,Stationery,399,155,1,0.05
+R00418,2025-05-25,East,Bottle,Lifestyle,699,310,4,0.05
+R00419,2025-10-29,East,Bottle,Lifestyle,699,310,1,0.0
+R00420,2025-11-30,North,Notebook set,Stationery,399,155,5,0.05
+R00421,2025-11-07,East,Keyboard,Electronics,1599,930,2,0.05
+R00422,2025-04-23,West,Backpack,Lifestyle,1999,1100,4,0.0
+R00423,2025-12-18,East,Keyboard,Electronics,1599,930,2,0.0
+R00424,2025-01-18,North,Bottle,Lifestyle,699,310,3,0.0
+R00425,2025-12-12,South,Desk lamp,Home,1299,725,4,0.0
+R00426,2025-08-09,East,Desk lamp,Home,1299,725,5,0.05
+R00427,2025-09-24,South,Backpack,Lifestyle,1999,1100,3,0.1
+R00428,2025-12-24,East,Storage box,Home,499,260,2,0.1
+R00429,2025-07-02,South,Desk lamp,Home,1299,725,4,0.15
+R00430,2025-07-06,West,Backpack,Lifestyle,1999,1100,2,0.0
+R00431,2025-03-04,South,Bottle,Lifestyle,699,310,3,0.1
+R00432,2025-05-09,South,Notebook set,Stationery,399,155,1,0.1
+R00433,2025-08-08,South,Desk lamp,Home,1299,725,4,0.1
+R00434,2025-01-31,East,Notebook set,Stationery,399,155,4,0.1
+R00435,2025-03-17,South,Storage box,Home,499,260,3,0.15
+R00436,2025-09-07,West,Backpack,Lifestyle,1999,1100,5,0.0
+R00437,2025-04-25,West,Bottle,Lifestyle,699,310,4,0.05
+R00438,2025-10-06,South,Backpack,Lifestyle,1999,1100,2,0.0
+R00439,2025-03-12,South,Desk lamp,Home,1299,725,1,0.05
+R00440,2025-07-26,West,Storage box,Home,499,260,4,0.0
+R00441,2025-05-16,West,Desk lamp,Home,1299,725,2,0.05
+R00442,2025-09-19,East,Bottle,Lifestyle,699,310,2,0.15
+R00443,2025-01-25,South,Notebook set,Stationery,399,155,2,0.15
+R00444,2025-01-04,West,Pen set,Stationery,249,95,3,0.0
+R00445,2025-02-18,North,Storage box,Home,499,260,5,0.1
+R00446,2025-01-01,South,Storage box,Home,499,260,1,0.1
+R00447,2025-08-14,South,Storage box,Home,499,260,4,0.0
+R00448,2025-03-07,South,Desk lamp,Home,1299,725,3,0.1
+R00449,2025-01-02,South,Storage box,Home,499,260,3,0.0
+R00450,2025-07-24,East,Notebook set,Stationery,399,155,4,0.0
+R00451,2025-06-15,North,Notebook set,Stationery,399,155,5,0.05
+R00452,2025-07-12,South,Bottle,Lifestyle,699,310,2,0.05
+R00453,2025-07-23,South,Notebook set,Stationery,399,155,2,0.1
+R00454,2025-12-26,East,Keyboard,Electronics,1599,930,1,0.0
+R00455,2025-08-21,North,Bottle,Lifestyle,699,310,1,0.1
+R00456,2025-11-09,South,Keyboard,Electronics,1599,930,3,0.0
+R00457,2025-06-06,North,Desk lamp,Home,1299,725,4,0.0
+R00458,2025-10-24,North,Notebook set,Stationery,399,155,1,0.1
+R00459,2025-11-28,East,Notebook set,Stationery,399,155,3,0.05
+R00460,2025-07-27,South,Backpack,Lifestyle,1999,1100,2,0.1
+R00461,2025-06-13,East,Pen set,Stationery,249,95,4,0.1
+R00462,2025-07-17,South,Keyboard,Electronics,1599,930,1,0.0
+R00463,2025-10-14,East,Keyboard,Electronics,1599,930,5,0.0
+R00464,2025-07-26,South,Notebook set,Stationery,399,155,1,0.05
+R00465,2025-06-20,West,Bottle,Lifestyle,699,310,2,0.1
+R00466,2025-12-15,East,Notebook set,Stationery,399,155,4,0.0
+R00467,2025-03-24,North,Notebook set,Stationery,399,155,4,0.15
+R00468,2025-06-16,South,Notebook set,Stationery,399,155,4,0.0
+R00469,2025-02-09,North,Backpack,Lifestyle,1999,1100,1,0.1
+R00470,2025-12-25,North,Pen set,Stationery,249,95,5,0.05
+R00471,2025-06-12,West,Pen set,Stationery,249,95,1,0.05
+R00472,2025-08-17,North,Keyboard,Electronics,1599,930,5,0.05
+R00473,2025-10-09,North,Storage box,Home,499,260,2,0.0
+R00474,2025-02-09,West,Backpack,Lifestyle,1999,1100,3,0.0
+R00475,2025-07-07,East,Bottle,Lifestyle,699,310,1,0.0
+R00476,2025-01-23,West,Notebook set,Stationery,399,155,4,0.05
+R00477,2025-10-23,East,Notebook set,Stationery,399,155,3,0.1
+R00478,2025-07-16,North,Storage box,Home,499,260,2,0.05
+R00479,2025-04-19,West,Desk lamp,Home,1299,725,4,0.05
+R00480,2025-01-05,North,Notebook set,Stationery,399,155,1,0.0
+R00481,2025-07-08,East,Desk lamp,Home,1299,725,3,0.05
+R00482,2025-06-13,North,Notebook set,Stationery,399,155,4,0.1
+R00483,2025-12-11,South,Keyboard,Electronics,1599,930,1,0.0
+R00484,2025-10-25,West,Backpack,Lifestyle,1999,1100,5,0.0
+R00485,2025-09-30,West,Backpack,Lifestyle,1999,1100,5,0.05
+R00486,2025-08-29,South,Bottle,Lifestyle,699,310,4,0.0
+R00487,2025-04-11,West,Keyboard,Electronics,1599,930,5,0.15
+R00488,2025-01-19,West,Notebook set,Stationery,399,155,4,0.0
+R00489,2025-05-12,East,Desk lamp,Home,1299,725,3,0.0
+R00490,2025-10-06,West,Desk lamp,Home,1299,725,2,0.0
+R00491,2025-07-08,South,Bottle,Lifestyle,699,310,2,0.15
+R00492,2025-12-29,North,Monitor,Electronics,13999,9700,1,0.0
+R00493,2025-08-14,West,Bottle,Lifestyle,699,310,1,0.15
+R00494,2025-04-07,East,Bottle,Lifestyle,699,310,5,0.0
+R00495,2025-05-28,West,Notebook set,Stationery,399,155,2,0.0
+R00496,2025-09-05,West,Monitor,Electronics,13999,9700,2,0.1
+R00497,2025-01-09,North,Storage box,Home,499,260,2,0.05
+R00498,2025-04-13,North,Monitor,Electronics,13999,9700,3,0.05
+R00499,2025-08-17,West,Keyboard,Electronics,1599,930,4,0.1
+R00500,2025-05-22,West,Desk lamp,Home,1299,725,4,0.05
+R00501,2025-11-11,West,Monitor,Electronics,13999,9700,4,0.15
+R00502,2025-09-20,East,Storage box,Home,499,260,5,0.1
+R00503,2025-02-22,West,Storage box,Home,499,260,1,0.0
+R00504,2025-08-17,West,Keyboard,Electronics,1599,930,3,0.0
+R00505,2025-08-13,West,Bottle,Lifestyle,699,310,2,0.0
+R00506,2025-12-16,South,Notebook set,Stationery,399,155,3,0.0
+R00507,2025-07-26,West,Desk lamp,Home,1299,725,2,0.1
+R00508,2025-02-11,West,Desk lamp,Home,1299,725,1,0.05
+R00509,2025-05-13,East,Keyboard,Electronics,1599,930,5,0.1
+R00510,2025-04-12,East,Pen set,Stationery,249,95,5,0.0
+R00511,2025-02-22,North,Bottle,Lifestyle,699,310,2,0.1
+R00512,2025-01-13,North,Monitor,Electronics,13999,9700,3,0.05
+R00513,2025-11-05,North,Notebook set,Stationery,399,155,2,0.05
+R00514,2025-01-04,North,Desk lamp,Home,1299,725,4,0.05
+R00515,2025-01-11,North,Pen set,Stationery,249,95,3,0.1
+R00516,2025-04-06,North,Bottle,Lifestyle,699,310,2,0.1
+R00517,2025-07-13,East,Notebook set,Stationery,399,155,5,0.0
+R00518,2025-01-05,South,Pen set,Stationery,249,95,2,0.0
+R00519,2025-09-29,South,Notebook set,Stationery,399,155,3,0.05
+R00520,2025-02-08,West,Notebook set,Stationery,399,155,5,0.0
+R00521,2025-08-15,North,Notebook set,Stationery,399,155,3,0.05
+R00522,2025-09-28,West,Notebook set,Stationery,399,155,1,0.1
+R00523,2025-10-31,West,Keyboard,Electronics,1599,930,4,0.0
+R00524,2025-04-14,West,Monitor,Electronics,13999,9700,4,0.05
+R00525,2025-08-13,East,Desk lamp,Home,1299,725,4,0.1
+R00526,2025-03-30,North,Storage box,Home,499,260,4,0.05
+R00527,2025-09-14,South,Notebook set,Stationery,399,155,2,0.05
+R00528,2025-07-03,North,Desk lamp,Home,1299,725,4,0.05
+R00529,2025-04-26,North,Pen set,Stationery,249,95,3,0.1
+R00530,2025-05-04,East,Backpack,Lifestyle,1999,1100,5,0.0
+R00531,2025-09-02,East,Desk lamp,Home,1299,725,4,0.0
+R00532,2025-02-20,East,Desk lamp,Home,1299,725,2,0.0
+R00533,2025-12-17,South,Bottle,Lifestyle,699,310,3,0.1
+R00534,2025-01-27,South,Monitor,Electronics,13999,9700,5,0.0
+R00535,2025-12-04,East,Bottle,Lifestyle,699,310,2,0.1
+R00536,2025-04-23,North,Storage box,Home,499,260,2,0.05
+R00537,2025-03-19,South,Bottle,Lifestyle,699,310,2,0.05
+R00538,2025-10-19,North,Desk lamp,Home,1299,725,4,0.1
+R00539,2025-02-06,South,Monitor,Electronics,13999,9700,1,0.1
+R00540,2025-07-06,West,Pen set,Stationery,249,95,1,0.05
+R00541,2025-10-26,South,Desk lamp,Home,1299,725,1,0.05
+R00542,2025-05-02,North,Notebook set,Stationery,399,155,1,0.0
+R00543,2025-01-20,East,Desk lamp,Home,1299,725,2,0.1
+R00544,2025-02-17,West,Desk lamp,Home,1299,725,1,0.1
+R00545,2025-11-16,East,Backpack,Lifestyle,1999,1100,4,0.0
+R00546,2025-06-03,West,Backpack,Lifestyle,1999,1100,1,0.0
+R00547,2025-11-26,North,Bottle,Lifestyle,699,310,5,0.1
+R00548,2025-10-16,West,Notebook set,Stationery,399,155,4,0.1
+R00549,2025-02-02,South,Pen set,Stationery,249,95,2,0.0
+R00550,2025-10-20,South,Pen set,Stationery,249,95,4,0.1
+R00551,2025-11-19,South,Keyboard,Electronics,1599,930,5,0.05
+R00552,2025-10-06,South,Keyboard,Electronics,1599,930,1,0.05
+R00553,2025-05-13,North,Notebook set,Stationery,399,155,2,0.0
+R00554,2025-05-15,South,Pen set,Stationery,249,95,4,0.15
+R00555,2025-05-01,West,Desk lamp,Home,1299,725,5,0.05
+R00556,2025-05-25,South,Keyboard,Electronics,1599,930,1,0.0
+R00557,2025-02-19,North,Notebook set,Stationery,399,155,2,0.05
+R00558,2025-09-24,East,Pen set,Stationery,249,95,5,0.05
+R00559,2025-09-05,West,Storage box,Home,499,260,4,0.0
+R00560,2025-09-05,South,Storage box,Home,499,260,4,0.05
+R00561,2025-12-26,North,Desk lamp,Home,1299,725,4,0.0
+R00562,2025-05-18,West,Monitor,Electronics,13999,9700,3,0.05
+R00563,2025-02-16,West,Keyboard,Electronics,1599,930,5,0.1
+R00564,2025-06-14,North,Keyboard,Electronics,1599,930,4,0.1
+R00565,2025-09-03,North,Notebook set,Stationery,399,155,4,0.0
+R00566,2025-12-15,South,Notebook set,Stationery,399,155,1,0.0
+R00567,2025-09-12,South,Bottle,Lifestyle,699,310,4,0.0
+R00568,2025-11-28,South,Keyboard,Electronics,1599,930,1,0.0
+R00569,2025-01-29,South,Pen set,Stationery,249,95,3,0.0
+R00570,2025-09-29,North,Keyboard,Electronics,1599,930,2,0.05
+R00571,2025-03-19,East,Notebook set,Stationery,399,155,3,0.05
+R00572,2025-11-15,West,Pen set,Stationery,249,95,5,0.0
+R00573,2025-02-21,East,Bottle,Lifestyle,699,310,5,0.05
+R00574,2025-06-17,West,Bottle,Lifestyle,699,310,1,0.05
+R00575,2025-12-16,South,Pen set,Stationery,249,95,5,0.05
+R00576,2025-03-22,North,Notebook set,Stationery,399,155,2,0.1
+R00577,2025-09-09,East,Notebook set,Stationery,399,155,4,0.1
+R00578,2025-03-02,South,Backpack,Lifestyle,1999,1100,2,0.05
+R00579,2025-10-27,North,Pen set,Stationery,249,95,4,0.0
+R00580,2025-02-01,West,Notebook set,Stationery,399,155,4,0.0
+R00581,2025-11-13,East,Desk lamp,Home,1299,725,5,0.05
+R00582,2025-12-01,South,Bottle,Lifestyle,699,310,1,0.0
+R00583,2025-06-19,North,Desk lamp,Home,1299,725,3,0.05
+R00584,2025-09-17,West,Desk lamp,Home,1299,725,5,0.1
+R00585,2025-12-20,South,Keyboard,Electronics,1599,930,3,0.0
+R00586,2025-09-05,South,Backpack,Lifestyle,1999,1100,1,0.05
+R00587,2025-03-10,North,Desk lamp,Home,1299,725,2,0.05
+R00588,2025-07-24,North,Storage box,Home,499,260,1,0.1
+R00589,2025-11-21,West,Pen set,Stationery,249,95,5,0.0
+R00590,2025-04-06,East,Notebook set,Stationery,399,155,4,0.05
+R00591,2025-09-20,East,Notebook set,Stationery,399,155,5,0.1
+R00592,2025-10-05,East,Backpack,Lifestyle,1999,1100,1,0.0
+R00593,2025-08-23,West,Storage box,Home,499,260,1,0.1
+R00594,2025-03-18,East,Backpack,Lifestyle,1999,1100,2,0.0
+R00595,2025-11-12,East,Storage box,Home,499,260,4,0.1
+R00596,2025-01-06,North,Desk lamp,Home,1299,725,1,0.0
+R00597,2025-10-23,South,Backpack,Lifestyle,1999,1100,4,0.0
+R00598,2025-02-07,North,Bottle,Lifestyle,699,310,2,0.0
+R00599,2025-09-15,East,Keyboard,Electronics,1599,930,1,0.0
+R00600,2025-01-24,North,Desk lamp,Home,1299,725,5,0.0
+R00601,2025-10-10,East,Notebook set,Stationery,399,155,1,0.1
+R00602,2025-10-21,North,Storage box,Home,499,260,3,0.05
+R00603,2025-01-26,West,Backpack,Lifestyle,1999,1100,2,0.0
+R00604,2025-09-20,East,Notebook set,Stationery,399,155,4,0.0
+R00605,2025-07-20,West,Notebook set,Stationery,399,155,3,0.1
+R00606,2025-04-30,South,Monitor,Electronics,13999,9700,5,0.0
+R00607,2025-03-06,North,Backpack,Lifestyle,1999,1100,5,0.0
+R00608,2025-05-27,East,Backpack,Lifestyle,1999,1100,4,0.1
+R00609,2025-02-21,North,Keyboard,Electronics,1599,930,4,0.05
+R00610,2025-01-01,North,Keyboard,Electronics,1599,930,4,0.0
+R00611,2025-04-17,East,Monitor,Electronics,13999,9700,3,0.05
+R00612,2025-04-13,North,Notebook set,Stationery,399,155,1,0.0
+R00613,2025-06-05,South,Notebook set,Stationery,399,155,5,0.15
+R00614,2025-11-15,North,Keyboard,Electronics,1599,930,3,0.15
+R00615,2025-10-26,North,Bottle,Lifestyle,699,310,5,0.15
+R00616,2025-09-13,West,Notebook set,Stationery,399,155,2,0.0
+R00617,2025-06-03,North,Storage box,Home,499,260,1,0.05
+R00618,2025-05-03,South,Pen set,Stationery,249,95,2,0.1
+R00619,2025-06-01,East,Desk lamp,Home,1299,725,5,0.1
+R00620,2025-06-28,North,Storage box,Home,499,260,3,0.1
+R00621,2025-06-08,South,Backpack,Lifestyle,1999,1100,4,0.05
+R00622,2025-12-04,East,Storage box,Home,499,260,2,0.15
+R00623,2025-02-16,South,Monitor,Electronics,13999,9700,3,0.0
+R00624,2025-02-07,South,Notebook set,Stationery,399,155,1,0.0
+R00625,2025-10-06,South,Keyboard,Electronics,1599,930,2,0.05
+R00626,2025-11-28,South,Notebook set,Stationery,399,155,2,0.1
+R00627,2025-08-08,North,Pen set,Stationery,249,95,3,0.0
+R00628,2025-05-13,South,Monitor,Electronics,13999,9700,5,0.1
+R00629,2025-05-27,North,Keyboard,Electronics,1599,930,5,0.05
+R00630,2025-02-24,South,Storage box,Home,499,260,2,0.0
+R00631,2025-01-02,North,Pen set,Stationery,249,95,5,0.0
+R00632,2025-11-12,West,Bottle,Lifestyle,699,310,5,0.15
+R00633,2025-06-13,North,Backpack,Lifestyle,1999,1100,4,0.0
+R00634,2025-05-14,North,Storage box,Home,499,260,3,0.1
+R00635,2025-11-25,East,Pen set,Stationery,249,95,4,0.1
+R00636,2025-01-31,North,Bottle,Lifestyle,699,310,4,0.05
+R00637,2025-02-02,West,Keyboard,Electronics,1599,930,2,0.0
+R00638,2025-12-08,North,Storage box,Home,499,260,1,0.15
+R00639,2025-11-18,North,Storage box,Home,499,260,2,0.0
+R00640,2025-09-30,South,Keyboard,Electronics,1599,930,3,0.05
+R00641,2025-02-26,South,Keyboard,Electronics,1599,930,4,0.0
+R00642,2025-08-13,South,Keyboard,Electronics,1599,930,4,0.05
+R00643,2025-08-30,North,Notebook set,Stationery,399,155,4,0.15
+R00644,2025-08-11,West,Desk lamp,Home,1299,725,2,0.0
+R00645,2025-05-06,South,Notebook set,Stationery,399,155,3,0.1
+R00646,2025-10-04,West,Pen set,Stationery,249,95,4,0.0
+R00647,2025-07-02,North,Desk lamp,Home,1299,725,2,0.05
+R00648,2025-08-02,West,Desk lamp,Home,1299,725,5,0.0
+R00649,2025-04-23,West,Storage box,Home,499,260,3,0.05
+R00650,2025-02-07,North,Keyboard,Electronics,1599,930,2,0.0
+R00651,2025-03-14,South,Keyboard,Electronics,1599,930,5,0.0
+R00652,2025-03-28,East,Backpack,Lifestyle,1999,1100,3,0.0
+R00653,2025-08-23,East,Desk lamp,Home,1299,725,2,0.15
+R00654,2025-04-30,South,Keyboard,Electronics,1599,930,2,0.0
+R00655,2025-10-15,North,Bottle,Lifestyle,699,310,5,0.15
+R00656,2025-06-20,South,Desk lamp,Home,1299,725,1,0.1
+R00657,2025-02-03,East,Keyboard,Electronics,1599,930,5,0.05
+R00658,2025-12-08,South,Storage box,Home,499,260,2,0.1
+R00659,2025-11-24,North,Storage box,Home,499,260,3,0.0
+R00660,2025-01-22,East,Notebook set,Stationery,399,155,1,0.05
+R00661,2025-09-22,South,Pen set,Stationery,249,95,1,0.05
+R00662,2025-07-19,South,Pen set,Stationery,249,95,4,0.05
+R00663,2025-09-03,North,Keyboard,Electronics,1599,930,3,0.05
+R00664,2025-10-05,West,Desk lamp,Home,1299,725,2,0.0
+R00665,2025-05-28,South,Monitor,Electronics,13999,9700,1,0.0
+R00666,2025-03-23,North,Pen set,Stationery,249,95,4,0.0
+R00667,2025-12-10,North,Bottle,Lifestyle,699,310,2,0.0
+R00668,2025-03-08,West,Storage box,Home,499,260,5,0.15
+R00669,2025-01-12,North,Notebook set,Stationery,399,155,1,0.0
+R00670,2025-03-01,East,Backpack,Lifestyle,1999,1100,1,0.05
+R00671,2025-05-12,West,Storage box,Home,499,260,1,0.15
+R00672,2025-09-05,South,Desk lamp,Home,1299,725,5,0.0
+R00673,2025-09-13,North,Storage box,Home,499,260,3,0.0
+R00674,2025-01-07,North,Pen set,Stationery,249,95,5,0.05
+R00675,2025-05-26,North,Notebook set,Stationery,399,155,2,0.0
+R00676,2025-02-16,East,Backpack,Lifestyle,1999,1100,3,0.0
+R00677,2025-04-12,South,Notebook set,Stationery,399,155,2,0.05
+R00678,2025-06-03,South,Bottle,Lifestyle,699,310,5,0.15
+R00679,2025-06-19,South,Storage box,Home,499,260,4,0.0
+R00680,2025-11-21,East,Monitor,Electronics,13999,9700,1,0.0
+R00681,2025-06-19,North,Desk lamp,Home,1299,725,4,0.0
+R00682,2025-01-07,West,Bottle,Lifestyle,699,310,3,0.1
+R00683,2025-04-02,North,Keyboard,Electronics,1599,930,1,0.0
+R00684,2025-05-02,North,Keyboard,Electronics,1599,930,2,0.1
+R00685,2025-02-25,West,Backpack,Lifestyle,1999,1100,1,0.0
+R00686,2025-01-28,West,Bottle,Lifestyle,699,310,3,0.1
+R00687,2025-06-20,East,Desk lamp,Home,1299,725,1,0.05
+R00688,2025-11-10,East,Notebook set,Stationery,399,155,5,0.05
+R00689,2025-03-03,South,Desk lamp,Home,1299,725,2,0.05
+R00690,2025-02-19,West,Pen set,Stationery,249,95,1,0.1
+R00691,2025-08-08,West,Bottle,Lifestyle,699,310,1,0.05
+R00692,2025-06-28,South,Pen set,Stationery,249,95,1,0.15
+R00693,2025-10-03,South,Storage box,Home,499,260,1,0.0
+R00694,2025-09-25,North,Storage box,Home,499,260,4,0.15
+R00695,2025-12-25,South,Bottle,Lifestyle,699,310,5,0.0
+R00696,2025-04-16,South,Pen set,Stationery,249,95,3,0.05
+R00697,2025-12-05,South,Monitor,Electronics,13999,9700,5,0.15
+R00698,2025-04-23,North,Notebook set,Stationery,399,155,5,0.0
+R00699,2025-10-21,South,Monitor,Electronics,13999,9700,3,0.1
+R00700,2025-10-22,South,Monitor,Electronics,13999,9700,3,0.0
+R00701,2025-10-18,South,Pen set,Stationery,249,95,4,0.05
+R00702,2025-01-21,North,Keyboard,Electronics,1599,930,1,0.15
+R00703,2025-06-26,South,Backpack,Lifestyle,1999,1100,2,0.15
+R00704,2025-04-13,North,Backpack,Lifestyle,1999,1100,2,0.1
+R00705,2025-01-14,East,Desk lamp,Home,1299,725,5,0.05
+R00706,2025-08-20,East,Backpack,Lifestyle,1999,1100,5,0.1
+R00707,2025-05-10,North,Bottle,Lifestyle,699,310,3,0.0
+R00708,2025-09-16,East,Pen set,Stationery,249,95,5,0.05
+R00709,2025-03-07,South,Backpack,Lifestyle,1999,1100,1,0.0
+R00710,2025-02-28,West,Pen set,Stationery,249,95,4,0.05
+R00711,2025-03-24,North,Pen set,Stationery,249,95,3,0.1
+R00712,2025-03-09,South,Bottle,Lifestyle,699,310,3,0.1
+R00713,2025-01-25,East,Storage box,Home,499,260,1,0.1
+R00714,2025-02-16,North,Notebook set,Stationery,399,155,4,0.05
+R00715,2025-06-04,North,Notebook set,Stationery,399,155,2,0.0
+R00716,2025-09-17,West,Desk lamp,Home,1299,725,4,0.1
+R00717,2025-09-28,South,Keyboard,Electronics,1599,930,3,0.05
+R00718,2025-02-13,West,Desk lamp,Home,1299,725,3,0.0
+R00719,2025-08-16,West,Keyboard,Electronics,1599,930,1,0.0
